@@ -3,12 +3,12 @@ pipeline {
     
     environment {
         // --- Thông tin AWS & Docker ---
-        AWS_ACCOUNT_ID = '527055790396' 
+        AWS_ACCOUNT_ID = '040954566426' 
         AWS_REGION     = 'ap-southeast-1' 
-        CLUSTER_NAME   = 'do2602' // Cần thay bằng tên Cluster thật của bạn
+        CLUSTER_NAME   = 'do2606' // Cần thay bằng tên Cluster thật của bạn
         
         // --- Thông tin Image ---
-        IMAGE_NAME     = 'do2602/trongdc'
+        IMAGE_NAME     = 'do2606/trongdc'
         IMAGE_TAG      = "youtube.v1.0.${env.BUILD_NUMBER}"
         ECR_URL        = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
         FULL_IMAGE     = "${ECR_URL}/${IMAGE_NAME}:${IMAGE_TAG}"
